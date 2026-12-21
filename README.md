@@ -30,7 +30,7 @@ Caso resuelto: índice cromático de las galletas **x = 6**.
 
 ## 1. Funciones de pertenencia
 
-![Índice cromático](pertenece_indice.png)
+![Índice cromático](pertenencia_indice.png)
 
 ![Temperatura del horno](pertenencia_temperatura.png)
 
